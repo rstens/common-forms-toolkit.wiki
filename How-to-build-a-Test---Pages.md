@@ -18,7 +18,7 @@ Your basic page looks like this:
 ```groovy
 package pages
 
-class **HomePage** extends BaseAppPage {
+class HomePage extends BaseAppPage {
 
     static at = { title == "Home" }
     static url = 'home'`
@@ -28,4 +28,15 @@ class **HomePage** extends BaseAppPage {
 
 }
 ```
+Please note the page name, it needs to start with a Capital Letter and end with "Page".
+
+## Step 2
+Identify the element in your page, which you want to use in your tests.
+Here we can hide some of the complexities of element identification and give our page elements unique and easy-to-understand names.
+Geb offers very powerful tools to make this happen even for very complex applications. Please refer to <https://gebish.org/manual/current/#the-code-code-function>(the Geb manual).
+
+Identified elements will be added to the `static content` section.
+Example: 
+
+
 
