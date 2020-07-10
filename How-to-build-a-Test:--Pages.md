@@ -122,7 +122,8 @@ This way you can hide a lot of complexity.
 ## Advanced Steps
 Modules are re-usable definitions of content that can be used across multiple pages. They are useful for modelling things like UI widgets that are used across multiple pages, or even for defining more complex UI elements in a page.
 
-They are defined in a manner similar to pages, but extend Module…
+They are defined in a manner similar to pages, but extend Module.
+
 '''groovy
 class FormModule extends Module {
     static content = {
@@ -140,6 +141,6 @@ class ModulePage extends BaseAppPage {
     }
 } 
 ```
-Details can be found in the <https://gebish.org/manual/current/#modules>(Geb manual).
+Details can be found in the <Geb manual>(https://gebish.org/manual/current/#modules).
 
 
