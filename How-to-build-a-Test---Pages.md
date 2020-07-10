@@ -67,5 +67,55 @@ It is also possible to use any CSS selector directly, for instance:
 
 This is often a first step to get something working, later you can refine the definition to something more robust that does not necessarily depends on the page being exactly like this for ever.
 
+The following is an actual project example of page used in testing:
+```groovy
+package pages
 
+class AdminHomePage extends BaseAppPage {
+
+    static at = { title == "Industrial Camps Admin" }
+    static url = 'minesoperatorscreening/admin'
+
+    static content = {
+        toolbarTitle { $("div", class: "v-toolbar__title title", "data-test":"btn-header-title",text: contains('Industrial Camps Admin')) }
+        header_One { $("h1.my-8") }
+        header_Two  { $("h3.mb-8") }
+        requestAccess { $("button", "data-test": "btn-base-secure-request-access")}
+        popUp { $("div.v-card").displayed }
+        okButton { $("button", "data-test": "btn-base-dialog-ok")}
+    }
+
+}
+```
+Note that it is also possible to tack on actions to the element definition like `popUp { $("div.v-card").displayed }'.
+This definition returns a boolean so we can use that to simply test by `assert popUp`.
+
+## Step 3
+It is also possible to add functions to the page definition so that in our test scripts we can simply refer to the function.
+For instance, if I want to create a function that clicks on a button, I can do the following:
+```groovy
+package pages
+
+class AdminHomePage extends BaseAppPage {
+
+    static at = { title == "Industrial Camps Admin" }
+    static url = 'minesoperatorscreening/admin'
+
+    static content = {
+        toolbarTitle { $("div", class: "v-toolbar__title title", "data-test":"btn-header-title",text: contains('Industrial Camps Admin')) }
+        header_One { $("h1.my-8") }
+        header_Two  { $("h3.mb-8") }
+        requestAccess { $("button", "data-test": "btn-base-secure-request-access")}
+        popUp { $("div.v-card").displayed }
+        okButton { $("button", "data-test": "btn-base-dialog-ok")}
+    }
+
+    void oK() {
+        okButton.click()
+    }
+
+}
+```
+And then in the test script simply call `oK()'.
+This way you can hide a lot of complexity.
 
