@@ -36,7 +36,36 @@ Here we can hide some of the complexities of element identification and give our
 Geb offers very powerful tools to make this happen even for very complex applications. Please refer to <https://gebish.org/manual/current/#the-code-code-function>(the Geb manual).
 
 Identified elements will be added to the `static content` section.
+
 Example: 
+
+
+
+```groovy
+package pages
+
+class HomePage extends BaseAppPage {
+
+    static at = { title == "Home" }
+    static url = 'home'`
+
+    static content = {
+      firstParagraph { $("div p", 0) }
+      somethingParagraph { $("div p", text: "something") }
+      pageTitle { $(title: "something") }
+    }
+
+}
+```
+Addressing these elements in the test would now be easy, for instance:
+```groovy
+assert firstParagraph.text() == "Hello"
+```
+It is also possible to use any CSS selector directly, for instance:
+`
+documentHeader { $("#wiki-wrapper > div.d-flex.flex-column.flex-md-row.gh-header > h1") }
+`
+This is often a first step to get something working, later you can refine the definition to something more robust that does not necessarily depends on the page being exactly like this for ever.
 
 
 
