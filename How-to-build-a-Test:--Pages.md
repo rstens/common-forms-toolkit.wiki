@@ -21,7 +21,7 @@ package pages
 class HomePage extends BaseAppPage {
 
     static at = { title == "Home" }
-    static url = 'home'`
+    static url = 'home'
 
     static content = {
     }
@@ -118,4 +118,28 @@ class AdminHomePage extends BaseAppPage {
 ```
 And then in the test script simply call `oK()'.
 This way you can hide a lot of complexity.
+
+## Advanced Steps
+Modules are re-usable definitions of content that can be used across multiple pages. They are useful for modelling things like UI widgets that are used across multiple pages, or even for defining more complex UI elements in a page.
+
+They are defined in a manner similar to pages, but extend Module…
+'''groovy
+class FormModule extends Module {
+    static content = {
+        button { $("input", type: "button") }
+    }
+}
+'''
+
+Pages can “include” modules using the following syntax…
+
+```groovy
+class ModulePage extends BaseAppPage {
+    static content = {
+        form { module FormModule }
+    }
+} 
+```
+Details can be found in the <https://gebish.org/manual/current/#modules>(Geb manual).
+
 
