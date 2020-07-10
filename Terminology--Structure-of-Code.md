@@ -12,24 +12,44 @@
 # Code Structure (important files indicated):
 
 BDDStack (root)
+
 ├───gradle
+
 └───src
+
     ├───main
+
     │   └───groovy
+
     │       └───listeners
+
     └───test
+
         ├───groovy
+
         │   ├───pages
+
         │   │   ├───app
+
         │   │   │   ├───base
+
         │   │   │   └───modal
+
         │   │   ├───external
+
         │   │   └───modules
+
         │   └───specs
+
         │       ├───base
+
         │       └───traits
+
         └───resources
+
             └───META-INF
+
                 └───services
+
 
 
