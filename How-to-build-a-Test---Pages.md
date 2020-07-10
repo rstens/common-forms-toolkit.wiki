@@ -15,7 +15,7 @@ For this you need to identify:
 * Identifiable elements that will allow you to determine that you are on the right page: typically this would be the html title, but can be any other element in the page.
 
 Your basic page looks like this:
-```
+```groovy
 package pages
 
 class **HomePage** extends BaseAppPage {
