@@ -141,6 +141,6 @@ class ModulePage extends BaseAppPage {
     }
 } 
 ```
-Details can be found in the <Geb manual>(https://gebish.org/manual/current/#modules).
+Details can be found in the [Geb Manual](https://gebish.org/manual/current/#modules).
 
 
