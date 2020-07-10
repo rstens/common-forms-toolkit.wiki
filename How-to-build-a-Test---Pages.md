@@ -62,9 +62,9 @@ Addressing these elements in the test would now be easy, for instance:
 assert firstParagraph.text() == "Hello"
 ```
 It is also possible to use any CSS selector directly, for instance:
-`
-documentHeader { $("#wiki-wrapper > div.d-flex.flex-column.flex-md-row.gh-header > h1") }
-`
+
+`documentHeader { $("#wiki-wrapper > div.d-flex.flex-column.flex-md-row.gh-header > h1") }`
+
 This is often a first step to get something working, later you can refine the definition to something more robust that does not necessarily depends on the page being exactly like this for ever.
 
 
