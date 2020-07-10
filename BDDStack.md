@@ -1,2 +1,2 @@
-[Introduction](introduction)
-[Running BDDStack](Run_BDDStack)
+* [Introduction](introduction)
+* [Running BDDStack](Run_BDDStack)
