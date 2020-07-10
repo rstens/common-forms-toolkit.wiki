@@ -7,3 +7,22 @@ BDDStack follows the Page Object pattern, the Page Object Pattern gives us a com
 **Page Objects** can be thought of as facing in two directions simultaneously. Facing towards the developer of a test, they represent the services offered by a particular page. Facing away from the developer, they should be the only thing that has a deep knowledge of the structure of the HTML of a page (or part of a page) It’s simplest to think of the methods on a Page Object as offering the "services" that a page offers rather than exposing the details and mechanics of the page. As an example, think of the inbox of any web-based email system. 
 
 The Page Object Pattern is an important technique, and Geb provides that support via its page and module constructs.
+
+## Step 1
+Identify the Pages you will need to "drive". 
+For this you need to identify:
+* URL of page (we'll only need the variable part after the [base url](BASEURL), so if you page is `http://demo.com/app/home`, your url will be `home `and you base url will be `http://demo.com/app/`. This base url is a variable that can be set to any location, which allows you to use the same tests against a variety of instances like DEV, TEST, UAT etc.)
+* Identifiable elements that will allow you to determine that you are on the right page: typically this would be the html title, but can be any other element in the page.
+
+Your basic page looks like this:
+```package pages
+
+class HomePage extends BaseAppPage {
+
+    static at = { title == "Home" }
+    static url = 'home'`
+
+    static content = {
+    }
+
+}```
