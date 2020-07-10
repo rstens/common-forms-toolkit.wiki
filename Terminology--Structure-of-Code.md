@@ -12,12 +12,19 @@
 # Code Structure (important files indicated):
 
 BDDStack (root)
-> .env
+> _.env_
 > > src
 > > > groovy
 > > > > test
 > > > > > pages
 > > > > > > app
+> > > > > > _page definitions for your application_
+> > > > > > > base
+> > > > > > > modal
+> > > > > > external
+> > > > > > > _page definitions for external pages that need to be checked_
+> > > > > > modules
+
 > > > > > specs
 
 
