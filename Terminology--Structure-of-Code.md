@@ -9,7 +9,7 @@
 | **BASEURL** | An environment variable set to point to our server. Can be set in your private `.env` file. |
 | **GEBCONFIG** | Your Geb configuration file, you will find it at `/src/test/resources`. |
 
-# Code Structure (important files indicated):
+# Code Structure:
 
 ```
 BDDStack (root)
