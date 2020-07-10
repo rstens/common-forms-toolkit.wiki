@@ -1,4 +1,4 @@
-Some key terminology:
+# Key terminology:
 | Term | Description |
 | :---:| :---|
 | **Page** | Web Page that your test will interact with. The page file will contain the definitions for the page. The pages files are stored at `src/test/groovy/pages` |
@@ -7,3 +7,17 @@ Some key terminology:
 | **Module** | Modules are definitions of page content that can be found in multiple pages, the files are stored at `src/test/groovy/pages/modules` |
 | **Trait** | A trait is a reusable set of methods and fields that can be added to one or more classes. We used them for inclusion of our utility functions. The files are stored at `src/test/groovy/specs/traits` |
 | **BASEURL** | An environment variable set to point to our server. Can be set in your private `.env` file. |
+| **GEBCONFIG** | Your Geb configuration file, you will find it at `/src/test/resources`. |
+
+# Code Structure (important files indicated):
+
+BDDStack (root)
+> .env
+> > src
+> > > groovy
+> > > > test
+> > > > > pages
+> > > > > > app
+> > > > > specs
+
+
