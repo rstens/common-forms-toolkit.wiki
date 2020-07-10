@@ -1,4 +1,5 @@
 * [Introduction](introduction)
 * [Running BDDStack](Run_BDDStack)
-* [How to build a Test](Build_a_Test)
+* [Terminology, Structure of Code](Terminology, Structure of Code)
+* [How to build a Test: Pages](Build_a_Test)
 
